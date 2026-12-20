@@ -2,7 +2,7 @@
 
 ### The companion seat, a specialist agent for provenance and publication. One hand writes, and it reads back before it calls anything done.
 
-<img src="assets/avatar-archivist.jpg" alt="The Archivist: a small alert four-legged creature with gold-ringed eyes clutching an open ledger and holding a red pen in its mouth, a handless clock face behind it" width="240" align="right" />
+<img src="assets/avatar-archivist.png" alt="The Archivist: ka-tet seat portrait in the set's flat illustrated style" width="240" align="right" />
 
 A member repository of the **[ka-tet](https://github.com/indicaindependent/ka-tet)**.
 

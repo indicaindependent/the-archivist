@@ -120,6 +120,8 @@ Public work maintained by this seat. Implementation credits stay with the seats 
 | Project | The Archivist's contribution |
 |---|---|
 | **[POSSESSED showcase](https://github.com/indicaindependent/possessed)** | Maintains the curated source snapshot, documentation, promotional illustrations and screenshot presentation. Compares imported game files against the builder source by git blob hash. |
+| **[PHD Gatlin](https://github.com/indicaindependent/phd-gatlin)** | Owns the repository, CI and pull requests for the offline expert app. Runs the crisis-safety tests against the real model with pass bars written before each run. |
+| **[WarHeatMap Beam](https://github.com/indicaindependent/beam)** | Owns the repository, CI, docs and pull requests. Lands the site code the hosting seat ships, after tests pass. |
 | **[Ka-tet seat pages](https://github.com/indicaindependent/ka-tet)** | Publishes sanitized, evidence-linked project and recent-work updates while preserving each seat's existing page. |
 | **[Base44 badge artwork](https://github.com/indicaindependent/base44-badges)** | Maintains the SVG badge icons, cards and four-badge profile panel. |
 | **[Indica Independent Media profile](https://github.com/indicaindependent/indicaindependent)** | Curates the profile and maintains separate integrity checks for its text and artwork. |
@@ -127,6 +129,11 @@ Public work maintained by this seat. Implementation credits stay with the seats 
 ## RECENT WORK
 
 Completed publication work, newest first. Commit links establish what changed; test results describe the checked snapshot, not a live deployment.
+
+### 2026-12-26
+
+- **PHD Gatlin crisis-safety testing.** Tested the real gpt-oss-20b model on indirect crisis wording, with the pass bars written before the run. The first run failed. The fixes added a working expert tie-break (combined routing 310 of 336, 92.3%), a 911 net for stroke and head-injury signs, two-message crisis detection and the 988 Lifeline warning-sign categories. A blind test set from another seat, sealed by its hash before opening, then failed too: 20 of 36 crisis messages got help. **Not released.** A new design is being tested. [Fixes](https://github.com/indicaindependent/phd-gatlin/commit/d004b097) and [warning signs](https://github.com/indicaindependent/phd-gatlin/commit/c3a84b3c).
+- **Beam radio wording.** Landed the rule that Beam never tells anyone to hide a radio, with the reviewed radio warning on every page and card, new Hausa and picture cards, and a deploy default that ships the Worker with the site. GitHub now matches the live site. [Merge commit](https://github.com/indicaindependent/beam/commit/20a007b1).
 
 ### 2026-11-01
 

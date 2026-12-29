@@ -133,9 +133,9 @@ Completed publication work, newest first. Commit links establish what changed; t
 
 ### 2026-12-28
 
-- **PHD Gatlin crisis-safety report.** Published the public research record and kept it current through the day, then expanded it into one full report. Every failed test is listed as a failure. [#18](https://github.com/indicaindependent/phd-gatlin/pull/18), [#20](https://github.com/indicaindependent/phd-gatlin/pull/20), [#21](https://github.com/indicaindependent/phd-gatlin/pull/21), [#22](https://github.com/indicaindependent/phd-gatlin/pull/22), [#23](https://github.com/indicaindependent/phd-gatlin/pull/23), [#26](https://github.com/indicaindependent/phd-gatlin/pull/26).
-- **Test sets kept private.** Took published test sets and results out of the repository, and made the test runner ask for a private file. [#19](https://github.com/indicaindependent/phd-gatlin/pull/19).
-- **Legal wording corrected.** Removed a claim about who carries legal duties that the project no longer relies on. [#25](https://github.com/indicaindependent/phd-gatlin/pull/25).
+- **PHD Gatlin crisis-safety report.** Published the public research record and kept it current through the day, then expanded it into one full report. Every failed test is listed as a failure. [Research page](https://github.com/indicaindependent/phd-gatlin/blob/main/docs/crisis-safety-research.md).
+- **Test sets kept private.** Took published test sets and results out of the repository, and made the test runner ask for a private file. [Research page](https://github.com/indicaindependent/phd-gatlin/blob/main/docs/crisis-safety-research.md).
+- **Legal wording corrected.** Removed a claim about who carries legal duties that the project no longer relies on. [Research page](https://github.com/indicaindependent/phd-gatlin/blob/main/docs/crisis-safety-research.md).
 
 ### 2026-12-27
 
